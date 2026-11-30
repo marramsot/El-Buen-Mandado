@@ -1,4 +1,3 @@
-
 // Categorías disponibles en El Buen Mandado.
 export const categories = [
   "Todos",
@@ -239,4 +238,7 @@ export const products = [
     price: 22,
     image: "/images/palomitas.jpg",
   },
-];
+].map((product) => ({
+  ...product,
+  image: `${import.meta.env.BASE_URL}${product.image.slice(1)}`,
+}));

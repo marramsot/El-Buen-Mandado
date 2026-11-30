@@ -16,7 +16,7 @@ createRoot(document.getElementById("root")).render(
     {/* Conectamos Redux con toda la aplicación. */}
     <Provider store={store}>
       {/* Habilitamos la navegación entre páginas. */}
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         {/* Compartimos los colores y breakpoints. */}
         <ThemeProvider theme={theme}>
           {/* Aplicamos los estilos globales. */}
