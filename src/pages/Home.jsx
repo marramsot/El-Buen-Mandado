@@ -50,7 +50,7 @@ const Home = () => {
         onChange={(event) => setSearch(event.target.value)}
       />
 
-      <Categories aria-label="Categorías de productos">
+      <Categories role="group" aria-label="Categorías de productos">
         {categories.map((category) => (
           <CategoryButton
             key={category}

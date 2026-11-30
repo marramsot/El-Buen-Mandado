@@ -25,7 +25,7 @@ export const LoginCard = styled.section`
 
 export const LoginTitle = styled.h1`
   margin-bottom: 10px;
-  color: #278C45;
+  color: #237A3D;
   font-size: 28px;
   text-align: center;
 `;
@@ -63,7 +63,7 @@ export const FormInput = styled.input`
   font-size: 15px;
 
   &:focus {
-    outline: 2px solid #278C45;
+    outline: 2px solid #237A3D;
     outline-offset: 1px;
   }
 `;
@@ -71,7 +71,7 @@ export const FormInput = styled.input`
 export const LoginButton = styled.button`
   padding: 13px;
   margin-top: 8px;
-  background-color: #278C45;
+  background-color: #237A3D;
   color: #FFFFFF;
   border: none;
   border-radius: 6px;
@@ -91,7 +91,7 @@ export const LoginFooter = styled.p`
   text-align: center;
 
   a {
-    color: #278C45;
+    color: #237A3D;
     font-weight: 600;
     text-decoration: none;
 

@@ -64,7 +64,7 @@ const GlobalStyles = createGlobalStyle`
 
   /* Mejoramos la navegación con teclado. */
   :focus-visible {
-    outline: 3px solid #278C45;
+    outline: 3px solid #237A3D;
     outline-offset: 3px;
   }
 

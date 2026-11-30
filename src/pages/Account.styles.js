@@ -25,7 +25,7 @@ export const AccountCard = styled.section`
 
 export const AccountTitle = styled.h1`
   margin-bottom: 12px;
-  color: #278C45;
+  color: #237A3D;
   font-size: 28px;
   text-align: center;
 `;
@@ -65,7 +65,7 @@ export const InfoValue = styled.p`
 export const LogoutButton = styled.button`
   width: 100%;
   padding: 13px;
-  background-color: #278C45;
+  background-color: #237A3D;
   color: #FFFFFF;
   border: none;
   border-radius: 6px;

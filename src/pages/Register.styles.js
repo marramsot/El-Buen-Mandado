@@ -16,7 +16,7 @@ export {
 } from "./Login.styles.js";
 
 export const SuccessMessage = styled.p`
-  color: #278C45;
+  color: #237A3D;
   font-size: 13px;
   text-align: center;
 `;
